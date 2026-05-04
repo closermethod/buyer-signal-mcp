@@ -1,0 +1,25 @@
+{
+  "name": "buyer-signal-mcp",
+  "version": "1.0.0",
+  "description": "B2B Buyer-Signal MCP for AI sales agents — structured intent signals from public sources (hiring posts, funding events, tech-stack changes, leadership shifts, expansion announcements). Built from 10+ years of B2B enterprise sales. Disclaimer: structured signal interpretation; verify before outreach.",
+  "main": "dist/main.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "npx ts-node src/main.ts"
+  },
+  "keywords": ["mcp", "buyer-signal", "intent", "ai-agent", "sales", "b2b", "outbound", "ai-sdr"],
+  "author": "Elisabeth Hitz <elibierhitz@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
+</content>
