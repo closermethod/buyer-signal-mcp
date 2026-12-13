@@ -28,7 +28,7 @@ const MCP_META = {
   version: "1.0.0",
   last_verified: "2026-Q2",
   author: "Elisabeth Hitz",
-  homepage: "https://elisabethhitz-mcp.netlify.app",
+  homepage: "https://mcp.elisabethhitz.com",
   github: "https://github.com/closermethod/buyer-signal-mcp",
   jurisdiction_caveat: "Outputs are structured B2B-sales signal interpretation frameworks. Not investment, financial, or legal advice. Not a substitute for human qualification. Verify any specific claim about a company, person, or event with primary sources before outreach.",
   data_input_note: "This MCP does NOT scrape data sources. Provide signal payload as input; receive interpretation as output. Use Apify / Clay / Apollo / Crunchbase / LinkedIn ecosystem for upstream data collection."
