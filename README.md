@@ -1,6 +1,6 @@
 # B2B Buyer-Signal MCP
 
-**Intent layer for AI sales agents — structured signal interpretation, not data scraping.**
+**Intent layer for AI sales agents, structured signal interpretation, not data scraping.**
 
 Built from 10+ years of B2B enterprise sales experience.
 
@@ -12,7 +12,7 @@ Built from 10+ years of B2B enterprise sales experience.
 
 Every AI SDR and sales agent today has the same structural gap: they have signal data (from Apollo, Clay, Crunchbase, scrapers, paid APIs) but no consistent interpretation layer. They know a target hired a Head of Sales, but they don't know what to do with that information.
 
-This MCP bridges that gap. **Provide a signal payload — receive structured outreach implications.**
+This MCP bridges that gap. **Provide a signal payload, receive structured outreach implications.**
 
 It does NOT scrape data sources. Use Apify / Clay / Apollo / Crunchbase / LinkedIn ecosystem for upstream collection. This MCP is the interpretation engine.
 
@@ -25,7 +25,7 @@ It does NOT scrape data sources. Use Apify / Clay / Apollo / Crunchbase / Linked
 | `interpret_tech_stack_change` | Same for tech-stack changes (added/removed competitor, warehouse adoption, compliance tooling) |
 | `interpret_leadership_change` | Same for C-suite changes (CEO/CFO/CTO/CMO/founder departures) |
 | `interpret_expansion_signal` | Same for market expansion (international office, vertical, product launch) |
-| `score_buyer_intent` | Composite intent score (0-100) given multiple signals — for prioritization |
+| `score_buyer_intent` | Composite intent score (0-100) given multiple signals, for prioritization |
 
 ## Sample Use
 
@@ -55,6 +55,6 @@ This v1.0 is the **interpretation layer**. Future versions:
 
 ## Built By
 
-[Elisabeth Hitz](https://www.linkedin.com/in/elisabethhitz) — 10+ years of B2B enterprise sales experience across ad-tech, SaaS, media, and global hiring. Five-year stretch overshooting quota at a publicly-listed ad-tech company. Now building MCP servers for the AI agent ecosystem.
+[Elisabeth Hitz](https://www.linkedin.com/in/elisabethhitz), 10+ years of B2B enterprise sales experience across ad-tech, SaaS, media, and global hiring. Five-year stretch overshooting quota at a publicly-listed ad-tech company. Now building MCP servers for the AI agent ecosystem.
 
 License: MIT
