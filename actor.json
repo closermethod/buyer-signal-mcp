@@ -1,7 +1,7 @@
 {
   "actorSpecification": 1,
   "name": "buyer-signal-mcp",
-  "title": "B2B Buyer-Signal MCP — Intent Layer for AI Sales Agents",
+  "title": "B2B Buyer-Signal MCP. Intent Layer for AI Sales Agents",
   "description": "MCP server giving AI sales agents structured B2B buyer signals: hiring posts, funding events, tech-stack changes, leadership shifts, expansion announcements. 6 tools. Disclaimer: signal interpretation framework; verify with primary sources before outreach.",
   "version": "1.0.0",
   "buildTag": "latest",
