@@ -1,8 +1,8 @@
 /**
  * B2B Buyer-Signal MCP Server v1.0
- * By Elisabeth Hitz — built from 10+ years of B2B enterprise sales experience
+ * By Elisabeth Hitz, built from 10+ years of B2B enterprise sales experience
  *
- * 6 tools for AI sales agents to INTERPRET buyer signals — not scrape them.
+ * 6 tools for AI sales agents to INTERPRET buyer signals, not scrape them.
  * The user provides signal data (a job posting, funding announcement, tech-stack change,
  * leadership shift, etc.); this MCP returns structured outreach implications.
  *
@@ -40,10 +40,10 @@ const MCP_META = {
 const HIRING_SIGNALS: Record<string, any> = {
   "head_of_sales": {
     signal_strength: "Very High",
-    interpretation: "Company is scaling revenue function — expect new tooling decisions in next 60-90 days. NEW Head of Sales typically reviews/replaces 30-50% of existing tech stack within first 90 days.",
+    interpretation: "Company is scaling revenue function, expect new tooling decisions in next 60-90 days. NEW Head of Sales typically reviews/replaces 30-50% of existing tech stack within first 90 days.",
     outreach_timing: "First contact: week 2-4 of new exec's tenure (post-onboarding, pre-decision)",
-    pitch_angle: "Reference their previous-company tech stack (LinkedIn check) — anchor on what worked there",
-    common_pitfalls: ["Reaching out week 1 (too early — no authority yet)", "Reaching out month 6+ (decisions already made)", "Generic 'congrats on the new role' opener — read as low-effort"],
+    pitch_angle: "Reference their previous-company tech stack (LinkedIn check), anchor on what worked there",
+    common_pitfalls: ["Reaching out week 1 (too early, no authority yet)", "Reaching out month 6+ (decisions already made)", "Generic 'congrats on the new role' opener, read as low-effort"],
     related_signals_to_correlate: ["recent SDR/AE hiring posts", "marketing leadership changes", "funding events", "geo expansion"],
     average_decision_window: "60-120 days from new exec start date"
   },
@@ -68,7 +68,7 @@ const HIRING_SIGNALS: Record<string, any> = {
   "sdr_team_expansion": {
     signal_strength: "High",
     interpretation: "Multiple SDR/BDR job posts in 30 days = aggressive outbound investment. Tooling decisions imminent (sales engagement, intent data, AI SDR layers).",
-    outreach_timing: "Now — when the team is small enough to influence tooling",
+    outreach_timing: "Now, when the team is small enough to influence tooling",
     pitch_angle: "Per-rep ROI math, ramp-time comparisons, AI augmentation angle",
     common_pitfalls: ["Selling to the AE manager when SDR manager owns the decision", "Ignoring SDR ops / RevOps gatekeeper"],
     related_signals_to_correlate: ["SDR ops roles", "AE hiring", "outbound platform job mentions in JDs"],
@@ -86,9 +86,9 @@ const HIRING_SIGNALS: Record<string, any> = {
   "head_of_security": {
     signal_strength: "High",
     interpretation: "Security maturity signal. SOC2/ISO27001/HIPAA-ready. Expect security tooling consolidation, IAM/SIEM/CSPM/cloud security decisions.",
-    outreach_timing: "Week 2-6 (often shorter window — security roles move fast)",
+    outreach_timing: "Week 2-6 (often shorter window, security roles move fast)",
     pitch_angle: "Compliance-readiness, audit support, integration with their current SIEM/IAM",
-    common_pitfalls: ["Generic 'we're SOC2 compliant' boast — they will ask deep questions", "Ignoring IT/RevOps/Engineering stakeholders"],
+    common_pitfalls: ["Generic 'we're SOC2 compliant' boast, they will ask deep questions", "Ignoring IT/RevOps/Engineering stakeholders"],
     related_signals_to_correlate: ["compliance announcements", "incident disclosures", "fundraise (security investment usually scales with funding)"],
     average_decision_window: "30-120 days (security has faster decision cycle than other functions)"
   }
@@ -100,7 +100,7 @@ const HIRING_SIGNALS: Record<string, any> = {
 const FUNDING_SIGNALS: Record<string, any> = {
   "seed": {
     signal_strength: "Medium",
-    interpretation: "$1-5M raised. Founders still primary decision-makers. Tooling decisions made quickly, often experimentally. Limited budget — $0-50K/yr per tool.",
+    interpretation: "$1-5M raised. Founders still primary decision-makers. Tooling decisions made quickly, often experimentally. Limited budget, $0-50K/yr per tool.",
     outreach_timing: "Within 30 days of announcement (high attention window)",
     pitch_angle: "Founder-friendly pricing, fast value delivery, free tier or trial",
     budget_band: "$0-50K/yr per tool",
@@ -132,10 +132,10 @@ const FUNDING_SIGNALS: Record<string, any> = {
     signal_strength: "Medium",
     interpretation: "$50M+ raised. Mature GTM. Procurement-led decisions. Long sales cycles. Often replacing existing tooling rather than greenfield.",
     outreach_timing: "Multi-touch over 6-12 months",
-    pitch_angle: "Replace [incumbent] with [you] — direct competitive displacement",
+    pitch_angle: "Replace [incumbent] with [you], direct competitive displacement",
     budget_band: "$100K-$2M+/yr per tool",
     typical_buyers: ["CRO", "CFO", "Procurement", "RFP committee"],
-    common_pitfalls: ["Cold outbound rarely works alone — need warm intro or analyst influence", "Ignoring procurement timeline"],
+    common_pitfalls: ["Cold outbound rarely works alone, need warm intro or analyst influence", "Ignoring procurement timeline"],
     average_decision_window: "180-540 days"
   },
   "ipo_recent": {
@@ -153,10 +153,10 @@ const FUNDING_SIGNALS: Record<string, any> = {
     interpretation: "Cost-cutting signal. Stack consolidation imminent. Tooling reductions announced. Renewals scrutinized.",
     outreach_timing: "Avoid first 90 days. Re-engage at 180+ days post-event with consolidation/cost-savings angle.",
     pitch_angle: "Consolidation savings, replace [N] tools with one, total cost of ownership",
-    budget_band: "Whatever they're cutting — frame your tool as net-negative cost",
+    budget_band: "Whatever they're cutting, frame your tool as net-negative cost",
     typical_buyers: ["CFO", "CRO under cost pressure", "RevOps charged with consolidation"],
     common_pitfalls: ["Pitching new spend during austerity", "Missing the consolidation angle entirely"],
-    average_decision_window: "Variable — driven by board reset"
+    average_decision_window: "Variable, driven by board reset"
   }
 };
 
@@ -167,17 +167,17 @@ const TECH_STACK_SIGNALS: Record<string, any> = {
   "added_competitor": {
     signal_strength: "High (negative)",
     interpretation: "Just signed with a competitor. Window is closed for 12-36 months unless contract renewal nears OR implementation fails.",
-    outreach_timing: "Re-engage 90-120 days before their typical contract renewal (annual: month 9-10; multi-year: ~6 months prior to end)",
+    outreach_timing: "Re-engage 90-120 days before their typical contract renewal (annual: month 9-10; multi-year: ~6 months before the end)",
     pitch_angle: "Switch-cost reduction, migration playbook, gotchas of incumbent",
     common_pitfalls: ["Wasting cycles in their honeymoon phase", "Aggressive 'rip and replace' pitching too early"],
     average_decision_window: "Wait it out + warm-up touches"
   },
   "removed_competitor": {
     signal_strength: "Very High (positive)",
-    interpretation: "They just churned from a competitor. ACTIVE buying window. They've already done category research — focus on differentiation, not category education.",
+    interpretation: "They just churned from a competitor. ACTIVE buying window. They've already done category research, focus on differentiation, not category education.",
     outreach_timing: "Within 7-14 days of detection",
     pitch_angle: "Know what they had, name the gap that drove churn, show your delta",
-    common_pitfalls: ["Treating them like new prospects (they're not — they're educated buyers)", "Not asking what specifically broke at the previous vendor"],
+    common_pitfalls: ["Treating them like new prospects (they're not, they're educated buyers)", "Not asking what specifically broke at the previous vendor"],
     average_decision_window: "30-60 days (they're motivated)"
   },
   "added_warehouse": {
@@ -246,7 +246,7 @@ const LEADERSHIP_SIGNALS: Record<string, any> = {
     signal_strength: "High (negative or positive)",
     interpretation: "Major culture/strategy signal. If founder out = professionalization signal. If founder back as CEO = reset signal. Either way, expect tooling review.",
     outreach_timing: "Week 4-8 (let dust settle)",
-    pitch_angle: "Tailor based on direction — professionalization (mature tooling) or reset (lean tooling)",
+    pitch_angle: "Tailor based on direction, professionalization (mature tooling) or reset (lean tooling)",
     common_pitfalls: ["Not reading the post-departure narrative carefully"],
     average_decision_window: "120-360 days"
   }
@@ -268,13 +268,13 @@ const EXPANSION_SIGNALS: Record<string, any> = {
     signal_strength: "Medium-High",
     interpretation: "Moving into new industry vertical. New compliance requirements, vertical-specific case studies needed. New buyer personas.",
     outreach_timing: "30-90 days",
-    pitch_angle: "Vertical-specific compliance, industry case studies, partner ecosystem in new vertical",
+    pitch_angle: "Vertical-specific compliance, industry case studies, partners in the new vertical",
     common_pitfalls: ["Treating new-vertical buyers like existing-vertical buyers (they have different language)"],
     average_decision_window: "60-180 days"
   },
   "product_launch": {
     signal_strength: "Medium",
-    interpretation: "New product category for the company. New revenue motion. Often new GTM team builds out — tooling decisions parallel to product launch.",
+    interpretation: "New product category for the company. New revenue motion. Often new GTM team builds out, tooling decisions parallel to product launch.",
     outreach_timing: "30-90 days post-launch",
     pitch_angle: "GTM enablement for new product line, peer launch case studies",
     common_pitfalls: ["Pitching general tools when they need product-launch-specific support"],
@@ -456,7 +456,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
       content: [{
         type: "text",
         text: JSON.stringify({
-          pack: "B2B Buyer-Signal MCP — Complete Library v1.0",
+          pack: "B2B Buyer-Signal MCP. Complete Library v1.0",
           author: "Elisabeth Hitz",
           credentials: ["10+ years B2B enterprise sales experience", "5+ years EMEA territory ownership"],
           modules: {
