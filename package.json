@@ -1,7 +1,7 @@
 {
   "name": "buyer-signal-mcp",
   "version": "1.0.0",
-  "description": "B2B Buyer-Signal MCP for AI sales agents — structured intent signals from public sources (hiring posts, funding events, tech-stack changes, leadership shifts, expansion announcements). Built from 10+ years of B2B enterprise sales. Disclaimer: structured signal interpretation; verify before outreach.",
+  "description": "B2B Buyer-Signal MCP for AI sales agents, structured intent signals from public sources (hiring posts, funding events, tech-stack changes, leadership shifts, expansion announcements). Built from 10+ years of B2B enterprise sales. Disclaimer: structured signal interpretation; verify before outreach.",
   "main": "dist/main.js",
   "type": "module",
   "scripts": {
